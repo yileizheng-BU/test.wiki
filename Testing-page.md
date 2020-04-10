@@ -4,11 +4,7 @@ ProcStreamOptionsGUI is an independent GUI that can display the current processi
 ## Choosing a processing stream configuration file
 After running Homer3 and navigating to a group folder, Homer3 will ask you to choose a processing options config file (.cfg format). If you already have one config file, select the one you have, and the processing stream will be loaded. If you do not have one to select, click the CANCEL button, and a Loading default config file dialog will appear, as shown below.  
 
-<br></br>
-<br></br>
-<img src="images/ExportData/01_Loading default config.png" width="300">
-<br></br>
-<br></br>
+![](https://raw.githubusercontent.com/wiki/yileizheng-BU/test/images/ExportData/01_LoadingDefaultConfig.PNG)
 
 
 Click the OK button, and a default config file will be generated for you.
@@ -17,7 +13,7 @@ Click the OK button, and a default config file will be generated for you.
 You can check the current processing stream and edit the parameters options in the processing stream by using the ProcStreamOptionsGUI. Please follow these steps:   
 1. To open the ProcStreamOptionsGUI, click the button **Edit Options** in Homer3 GUI.
 
-![](https://raw.githubusercontent.com/wiki/yileizheng-BU/test/images/ExportData/02_Edit%20options.PNG)
+![](https://raw.githubusercontent.com/wiki/yileizheng-BU/test/images/ExportData/02_EditOptions.PNG)
 
 
 2. The ProcStreamOptionsGUI dialog will appear. If you have selected your own config file, the processing stream will be displayed in the dialog. If a default processing stream has been loaded, the dialog will be shown as follows.  
