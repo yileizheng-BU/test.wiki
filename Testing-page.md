@@ -36,7 +36,7 @@ The default provides a simple processing stream as an example consisting of four
 
 <br></br>
 <br></br>
-<img src="images/SelectProc/01_Loading default config.png" width="600">
+<img src="images/ExportData/FileMenuExportHRFMean.png" width="600">
 <br></br>
 <br></br>
 
