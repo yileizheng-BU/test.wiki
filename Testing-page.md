@@ -22,13 +22,13 @@ You can check the current processing stream and edit the parameters options in t
 
 2. The ProcStreamOptionsGUI dialog will appear. If you have selected your own config file, the processing stream will be displayed in the dialog. If a default processing stream has been loaded, the dialog will be shown as follows.  
 
-![](https://raw.githubusercontent.com/wiki/yileizheng-BU/test/images/ExportData/03_default processing stream.PNG)
+![](https://raw.githubusercontent.com/wiki/yileizheng-BU/test/images/ExportData/03_default%processing stream.PNG)
 
 The default provides a simple processing stream as an example consisting of four functions: hmrR_Intensity2OD, hmrR_BandpassFilt, hmrR_OD2Conc_new, and hmrR_BlockAvg. Each function is divided into rows by gray lines and typically contains function name, parameters associated with the function, and edit boxes where the parameter values can be modified. Furthermore, placing the cursor over the function name will bring up a brief introduction to the function.  
 
 3. Type in the edit boxes to modify the function parameters or leave them as default values. Click the **EXIT** button to close the dialog, and you will return to the Homer3 GUI.  
 
-![](https://raw.githubusercontent.com/wiki/yileizheng-BU/test/images/ExportData/04_parameters dialog.PNG)
+![](https://raw.githubusercontent.com/wiki/yileizheng-BU/test/images/ExportData/04_parameters%dialog.PNG)
 
 
 4. Note that prior to opening the ProcStreamOptionsGUI, please first select the element that you want to check.  
