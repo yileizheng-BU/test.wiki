@@ -18,7 +18,7 @@ You can check the current processing stream and edit the parameters options in t
 
 <br></br>
 <br></br>
-<img src="images/SelectProc/02_Edit options.png" width="600">
+<img src="images/SelectProc/03_default processing stream.png" width="600">
 <br></br>
 <br></br>
 
@@ -36,7 +36,7 @@ The default provides a simple processing stream as an example consisting of four
 
 <br></br>
 <br></br>
-<img src="images/SelectProc/04_parameters dialog.png" width="600">
+<img src="images/SelectProc/01_Loading default config.png" width="600">
 <br></br>
 <br></br>
 
@@ -45,7 +45,7 @@ The default provides a simple processing stream as an example consisting of four
 
 <br></br>
 <br></br>
-<img src="images/SelectProc/05_edit options for run.png" width="600">
+<img src="images/SelectProc/01_Loading default config.png" width="600">
 <br></br>
 <br></br>
 
@@ -53,7 +53,7 @@ The default provides a simple processing stream as an example consisting of four
 
 <br></br>
 <br></br>
-<img src="images/SelectProc/06_edit options for subj.png" width="600">
+<img src="images/SelectProc/01_Loading default config.png" width="600">
 <br></br>
 <br></br>
 
@@ -61,7 +61,7 @@ The default provides a simple processing stream as an example consisting of four
 
 <br></br>
 <br></br>
-<img src="images/SelectProc/07_edit options for group.png" width="600">
+<img src="images/SelectProc/01_Loading default config.png" width="600">
 <br></br>
 <br></br>
 
@@ -71,7 +71,7 @@ If you have specific data processing needs that vary from the default configurat
 
 <br></br>
 <br></br>
-<img src="images/SelectProc/08_open processing gui.png" width="600">
+<img src="images/SelectProc/01_Loading default config.png" width="600">
 <br></br>
 <br></br>
 
@@ -79,7 +79,7 @@ If you have specific data processing needs that vary from the default configurat
 
 <br></br>
 <br></br>
-<img src="images/SelectProc/09_proc stream edit gui window.png" width="600">
+<img src="images/SelectProc/01_Loading default config.png" width="600">
 <br></br>
 <br></br>
  
@@ -92,7 +92,7 @@ If you have specific data processing needs that vary from the default configurat
 
 <br></br>
 <br></br>
-<img src="images/SelectProc/10_clear all stream.png" width="600">
+<img src="images/SelectProc/01_Loading default config.png" width="600">
 <br></br>
 <br></br>
 
@@ -100,7 +100,7 @@ The dialog would look like this, with no entries in the Current Processing Strea
 
 <br></br>
 <br></br>
-<img src="images/SelectProc/11_blank stream window.png" width="600">
+<img src="images/SelectProc/01_Loading default config.png" width="600">
 <br></br>
 <br></br>
  
@@ -114,13 +114,13 @@ To create this processing stream, select each of the four functions above from t
 
 <br></br>
 <br></br>
-<img src="images/SelectProc/12_adding functions.png" width="600">
+<img src="images/SelectProc/01_Loading default config.png" width="600">
 <br></br>
 <br></br>
 
 <br></br>
 <br></br>
-<img src="images/SelectProc/13_processing stream example.png" width="600">
+<img src="images/SelectProc/01_Loading default config.png" width="600">
 <br></br>
 <br></br>
  
@@ -128,7 +128,7 @@ To create this processing stream, select each of the four functions above from t
 
 <br></br>
 <br></br>
-<img src="images/SelectProc/14_up or down functions.png" width="600">
+<img src="images/SelectProc/01_Loading default config.png" width="600">
 <br></br>
 <br></br>
  
@@ -136,13 +136,13 @@ To create this processing stream, select each of the four functions above from t
 
 <br></br>
 <br></br>
-<img src="images/SelectProc/15_functions for subj.png" width="600">
+<img src="images/SelectProc/01_Loading default config.png" width="600">
 <br></br>
 <br></br>
 
 <br></br>
 <br></br>
-<img src="images/SelectProc/16_functions for group.png" width="600">
+<img src="images/SelectProc/01_Loading default config.png" width="600">
 <br></br>
 <br></br>
  
@@ -150,13 +150,13 @@ To create this processing stream, select each of the four functions above from t
 
 <br></br>
 <br></br>
-<img src="images/SelectProc/17_save config file.png" width="600">
+<img src="images/SelectProc/01_Loading default config.png" width="600">
 <br></br>
 <br></br>
 
 <br></br>
 <br></br>
-<img src="images/SelectProc/18_give name to config file.png" width="600">
+<img src="images/SelectProc/01_Loading default config.png" width="600">
 <br></br>
 <br></br>
 
@@ -164,13 +164,13 @@ To create this processing stream, select each of the four functions above from t
 
 <br></br>
 <br></br>
-<img src="images/SelectProc/19_load config file.png" width="600">
+<img src="images/SelectProc/01_Loading default config.png" width="600">
 <br></br>
 <br></br>
 
 <br></br>
 <br></br>
-<img src="images/SelectProc/20_select a config file.png" width="600">
+<img src="images/SelectProc/01_Loading default config.png" width="600">
 <br></br>
 <br></br>
 
