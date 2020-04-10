@@ -18,7 +18,7 @@ You can check the current processing stream and edit the parameters options in t
 
 <br></br>
 <br></br>
-<img src="images/SelectProc/02_Edit options.png" width="600">
+<img src="images/SelectProc/03_default processing stream.png" width="600">
 <br></br>
 <br></br>
 
