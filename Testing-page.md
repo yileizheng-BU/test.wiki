@@ -21,11 +21,7 @@ You can check the current processing stream and edit the parameters options in t
 
 2. The ProcStreamOptionsGUI dialog will appear. If you have selected your own config file, the processing stream will be displayed in the dialog. If a default processing stream has been loaded, the dialog will be shown as follows.  
 
-<br></br>
-<br></br>
-<img src="images/ExportData/03_DefaultProcessingStream" width="600">
-<br></br>
-<br></br>
+![](https://raw.githubusercontent.com/wiki/yileizheng-BU/test/images/ExportData/03_DefaultProcessingStream.PNG)
 
 The default provides a simple processing stream as an example consisting of four functions: hmrR_Intensity2OD, hmrR_BandpassFilt, hmrR_OD2Conc_new, and hmrR_BlockAvg. Each function is divided into rows by gray lines and typically contains function name, parameters associated with the function, and edit boxes where the parameter values can be modified. Furthermore, placing the cursor over the function name will bring up a brief introduction to the function.  
 
