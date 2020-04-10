@@ -6,7 +6,7 @@ After running Homer3 and navigating to a group folder, Homer3 will ask you to ch
 
 <br></br>
 <br></br>
-<img src="images/SelectProc/04_parameters dialog.png" width="600">
+<img src="images/ExportData/FileMenuExportHRFMean.png" width="600">
 <br></br>
 <br></br>
 
