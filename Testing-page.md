@@ -6,7 +6,7 @@ After running Homer3 and navigating to a group folder, Homer3 will ask you to ch
 
 <br></br>
 <br></br>
-<img src="images/SelectProc/LoadingDefaultConfig.png" width="300">
+<img src="images/SelectProc_copy/02.png" width="300">
 <br></br>
 <br></br>
 
