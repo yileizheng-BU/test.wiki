@@ -18,7 +18,7 @@ You can check the current processing stream and edit the parameters options in t
 
 <br></br>
 <br></br>
-<img src="images/SelectProc_copy/02.png" width="700">
+<img src="images/SelectProc/EditOptions.png" width="600">
 <br></br>
 <br></br>
 
@@ -34,15 +34,18 @@ The default provides a simple processing stream as an example consisting of four
 
 3. Type in the edit boxes to modify the function parameters or leave them as default values. Click the **EXIT** button to close the dialog, and you will return to the Homer3 GUI.  
 
-![](https://raw.githubusercontent.com/wiki/yileizheng-BU/test/images/ExportData/04_parameters%dialog.PNG)
-
+<br></br>
+<br></br>
+<img src="images/SelectProc/ParametersDialog.png" width="600">
+<br></br>
+<br></br>
 
 4. Note that prior to opening the ProcStreamOptionsGUI, please first select the element that you want to check.  
    * If you wish to check the processing stream for a run (snirf file), select the run in the data tree hierarchy from the Current Processing Element window or select the **Run** button from the Processing Level window. Then the ProcStreamOptionsGUI dialog will look like below.  
 
 <br></br>
 <br></br>
-<img src="images/ExportData/05_edit options for run.png" width="600">
+<img src="images/SelectProc/EditOptionsforRun.png" width="600">
 <br></br>
 <br></br>
 
@@ -50,7 +53,7 @@ The default provides a simple processing stream as an example consisting of four
 
 <br></br>
 <br></br>
-<img src="images/ExportData/06_edit options for subj.png" width="600">
+<img src="images/SelectProc/EditOptionsforSubj.png" width="600">
 <br></br>
 <br></br>
 
@@ -58,7 +61,7 @@ The default provides a simple processing stream as an example consisting of four
 
 <br></br>
 <br></br>
-<img src="images/ExportData/07_edit options for group.png" width="600">
+<img src="images/SelectProc/EditOptionsforGroup.png" width="600">
 <br></br>
 <br></br>
 
@@ -68,7 +71,7 @@ If you have specific data processing needs that vary from the default configurat
 
 <br></br>
 <br></br>
-<img src="images/ExportData/08_open processing gui.png" width="600">
+<img src="images/SelectProc/OpenProcessingGui.png" width="600">
 <br></br>
 <br></br>
 
@@ -76,7 +79,7 @@ If you have specific data processing needs that vary from the default configurat
 
 <br></br>
 <br></br>
-<img src="images/ExportData/09_proc stream edit gui window.png" width="600">
+<img src="images/SelectProc/ProcStreamEditGuiWindow.png" width="600">
 <br></br>
 <br></br>
  
@@ -89,7 +92,7 @@ If you have specific data processing needs that vary from the default configurat
 
 <br></br>
 <br></br>
-<img src="images/ExportData/10_clear all stream.png" width="600">
+<img src="images/SelectProc/ClearAllStream.png" width="600">
 <br></br>
 <br></br>
 
@@ -97,7 +100,7 @@ The dialog would look like this, with no entries in the Current Processing Strea
 
 <br></br>
 <br></br>
-<img src="images/ExportData/11_blank stream window.png" width="600">
+<img src="images/SelectProc/BlankStreamWindow.png" width="600">
 <br></br>
 <br></br>
  
@@ -111,13 +114,13 @@ To create this processing stream, select each of the four functions above from t
 
 <br></br>
 <br></br>
-<img src="images/ExportData/12_adding functions.png" width="600">
+<img src="images/SelectProc/AddingFunctions.png" width="600">
 <br></br>
 <br></br>
 
 <br></br>
 <br></br>
-<img src="images/ExportData/13_processing stream example.png" width="600">
+<img src="images/SelectProc/ProcessingStreamExample.png" width="600">
 <br></br>
 <br></br>
  
@@ -125,7 +128,7 @@ To create this processing stream, select each of the four functions above from t
 
 <br></br>
 <br></br>
-<img src="images/ExportData/14_up or down functions.png" width="600">
+<img src="images/SelectProc/UpDownFunctions.png" width="600">
 <br></br>
 <br></br>
  
@@ -133,13 +136,13 @@ To create this processing stream, select each of the four functions above from t
 
 <br></br>
 <br></br>
-<img src="images/ExportData/15_functions for subj.png" width="600">
+<img src="images/SelectProc/FunctionsForSubj.png" width="600">
 <br></br>
 <br></br>
 
 <br></br>
 <br></br>
-<img src="images/ExportData/16_functions for group.png" width="600">
+<img src="images/SelectProc/FunctionsForGroup.png" width="600">
 <br></br>
 <br></br>
  
@@ -147,13 +150,13 @@ To create this processing stream, select each of the four functions above from t
 
 <br></br>
 <br></br>
-<img src="images/ExportData/17_save config file.png" width="600">
+<img src="images/SelectProc/SaveConfigFile.png" width="600">
 <br></br>
 <br></br>
 
 <br></br>
 <br></br>
-<img src="images/ExportData/18_give name to config file.png" width="600">
+<img src="images/SelectProc/GiveName2ConfigFile.png" width="600">
 <br></br>
 <br></br>
 
@@ -161,13 +164,13 @@ To create this processing stream, select each of the four functions above from t
 
 <br></br>
 <br></br>
-<img src="images/ExportData/19_load config file.png" width="600">
+<img src="images/SelectProc/LoadConfigFile.png" width="600">
 <br></br>
 <br></br>
 
 <br></br>
 <br></br>
-<img src="images/ExportData/20_select a config file.png" width="600">
+<img src="images/SelectProc/SelectConfigFile.png" width="600">
 <br></br>
 <br></br>
 
@@ -175,6 +178,6 @@ To create this processing stream, select each of the four functions above from t
 
 <br></br>
 <br></br>
-<img src="images/ExportData/21_exit procstream gui.png" width="600">
+<img src="images/SelectProc/ExitProcstreamGUI.png" width="600">
 <br></br>
 <br></br>
