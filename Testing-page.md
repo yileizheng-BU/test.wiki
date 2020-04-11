@@ -92,7 +92,7 @@ If you have specific data processing needs that vary from the default configurat
 
 <br></br>
 <br></br>
-<img src="images/SelectProc/ClearAllStream.png" width="600">
+<img src="images/SelectProc/ClearAllFunctions.png" width="600">
 <br></br>
 <br></br>
 
