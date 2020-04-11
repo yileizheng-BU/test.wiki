@@ -6,7 +6,7 @@ After running Homer3 and navigating to a group folder, Homer3 will ask you to ch
 
 <br></br>
 <br></br>
-<img src="images/ExportData/01_LoadingDefaultConfig.png" width="300">
+<img src="images/SelectProc/LoadingDefaultConfig.png" width="300">
 <br></br>
 <br></br>
 
@@ -16,12 +16,19 @@ Click the OK button, and a default config file will be generated for you.
 You can check the current processing stream and edit the parameters options in the processing stream by using the ProcStreamOptionsGUI. Please follow these steps:   
 1. To open the ProcStreamOptionsGUI, click the button **Edit Options** in Homer3 GUI.
 
-![](https://raw.githubusercontent.com/wiki/yileizheng-BU/test/images/ExportData/02_EditOptions.PNG)
-
+<br></br>
+<br></br>
+<img src="images/SelectProc/EditOptions.png" width="600">
+<br></br>
+<br></br>
 
 2. The ProcStreamOptionsGUI dialog will appear. If you have selected your own config file, the processing stream will be displayed in the dialog. If a default processing stream has been loaded, the dialog will be shown as follows.  
 
-![](https://raw.githubusercontent.com/wiki/yileizheng-BU/test/images/ExportData/03_DefaultProcessingStream.PNG)
+<br></br>
+<br></br>
+<img src="images/SelectProc/DefaultProcessingStream.png" width="600">
+<br></br>
+<br></br>
 
 The default provides a simple processing stream as an example consisting of four functions: hmrR_Intensity2OD, hmrR_BandpassFilt, hmrR_OD2Conc_new, and hmrR_BlockAvg. Each function is divided into rows by gray lines and typically contains function name, parameters associated with the function, and edit boxes where the parameter values can be modified. Furthermore, placing the cursor over the function name will bring up a brief introduction to the function.  
 
