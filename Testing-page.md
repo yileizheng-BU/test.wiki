@@ -22,7 +22,7 @@ You can check the current processing stream and edit the parameters options in t
 <br></br>
 <br></br>
 
-![](https://raw.githubusercontent.com/wiki/yileizheng-BU/test/images/SelectProc/EditOptions.png)
+![](https://raw.githubusercontent.com/wiki/yileizheng-BU/test/images/SelectProc/LoadingDefaultConfig.png)
 
 2. The ProcStreamOptionsGUI dialog will appear. If you have selected your own config file, the processing stream will be displayed in the dialog. If a default processing stream has been loaded, the dialog will be shown as follows.  
 
