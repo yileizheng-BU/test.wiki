@@ -27,6 +27,6 @@ But any one of the 5 GUIs can be run separately and all do essentially the same 
 Please go to the following links for detailed manuals:
 1. Download
 2. Install
-3. Selecting Current Processing
+3. [Selecting Current Processing](https://github.com/yileizheng-BU/test/wiki/Selecting-Current-Processing)
 4. Running Processing Stream
 5. Export HRF and HRF mean data
