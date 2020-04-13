@@ -23,3 +23,10 @@ FuncRegistry is the data structure containing the list of ALL user functions ava
 Typically the four GUIs StimEditGUI, PlotProbeGUI, ProcStreamEditGUI, and ProcStreamOptionsGUI will be started from the "MainGUI".
 
 But any one of the 5 GUIs can be run separately and all do essentially the same thing at start up; load the data files in a group folder and the list of user function into the two main data structures, DataTree and FuncRegistry. They then display and/or edit these two data structures in various ways depending on the purpose of the particular GUI. 
+
+Please go to the following links for detailed manuals:
+1. Download
+2. Install
+3. Selecting Current Processing
+4. Running Processing Stream
+5. Export HRF and HRF mean data
