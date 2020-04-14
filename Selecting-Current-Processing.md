@@ -6,7 +6,7 @@ After running Homer3 and navigating to a group folder, Homer3 will ask you to ch
 
 <br></br>
 <br></br>
-<img src="images/SelectProc/EditOptionsBIG.png" width="600">
+<img src="images/SelectProc/LoadingDefaultConfig.png" width="300">
 <br></br>
 <br></br>
 
@@ -18,11 +18,9 @@ You can check the current processing stream and edit the parameters options in t
 
 <br></br>
 <br></br>
-<img src="images/SelectProc/AddingFunctions2.png" width="600">
+<img src="images/SelectProc/EditOptions.png" width="600">
 <br></br>
 <br></br>
-
-![](https://raw.githubusercontent.com/wiki/yileizheng-BU/test/images/SelectProc/LoadingDefaultConfig.png)
 
 2. The ProcStreamOptionsGUI dialog will appear. If you have selected your own config file, the processing stream will be displayed in the dialog. If a default processing stream has been loaded, the dialog will be shown as follows.  
 
@@ -94,7 +92,7 @@ If you have specific data processing needs that vary from the default configurat
 
 <br></br>
 <br></br>
-<img src="images/SelectProc/ClearAllStream.png" width="600">
+<img src="images/SelectProc/ClearAllFunctions.png" width="600">
 <br></br>
 <br></br>
 
