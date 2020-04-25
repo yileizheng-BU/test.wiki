@@ -41,6 +41,6 @@ The Plot Window is designed to magnify and pan the data displayed in the Data Pl
 <img src="images/GUI/PlotWindow.png" width="800">
 <br></br>
 <br></br>
-To zoom in the plot, drag the mouse over the data you wish to magnify in the Data Plot Window. Then click on the left or right arrow buttons to pan the zoomed data.  
-To zoom out, right-click in the Data Plot Window or scroll down the mouse wheel. You can also click the Reset View button to reset the data display to the entire (original) time course.  
-You can also change the range of x-axis or y-axis by clicking on the Fix X-range or Fix Y-range options, and typing numbers in the corresponding text box. 
+* To zoom in the plot, drag the mouse over the data you wish to magnify in the Data Plot Window. Then click on the left or right arrow buttons to pan the zoomed data.  
+* To zoom out, right-click in the Data Plot Window or scroll down the mouse wheel. You can also click the Reset View button to reset the data display to the entire (original) time course.  
+* You can also change the range of x-axis or y-axis by clicking on the Fix X-range or Fix Y-range options, and typing numbers in the corresponding text box. 
