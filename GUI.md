@@ -1,7 +1,7 @@
 
 ## MainGUI
 
-1. [Features of MainGUI] (https://www.nitrc.org/plugins/mwiki/index.php/homer2:Main_Features_of_the_GUI#Probe_window)  
+1. [Features of MainGUI](https://www.nitrc.org/plugins/mwiki/index.php/homer2:Main_Features_of_the_GUI#Probe_window)  
 2. [Loading dataset and converting format](https://www.nitrc.org/plugins/mwiki/index.php/homer2:Main_Features_of_the_GUI#Making_channel_data_invisible)  
 3. [Viewing raw data before processing](https://www.nitrc.org/plugins/mwiki/index.php/homer2:Main_Features_of_the_GUI#File_window)  
 4. [Manually excluding data](https://www.nitrc.org/plugins/mwiki/index.php/homer2:Main_Features_of_the_GUI#Data_Window_and_Plot_Panel)  
@@ -29,3 +29,6 @@
 2. [Setting processing stream parameters](https://www.nitrc.org/plugins/mwiki/index.php/homer2:Viewing_Processed_and_Unprocessed_Data#Optical_Density)
 3. [Create your own processing stream](https://www.nitrc.org/plugins/mwiki/index.php/homer2:Viewing_Processed_and_Unprocessed_Data#Hemoglobin_Concentration)
 4. [Loading and editing a processing stream](https://www.nitrc.org/plugins/mwiki/index.php/homer2:Viewing_Processed_and_Unprocessed_Data#Hemodynamic_response_function_.28HRF.29)
+
+## PlotProbeGUI
+1. [Viewing HRF in Probe Space](https://www.nitrc.org/plugins/mwiki/index.php/homer2:Viewing_Processed_and_Unprocessed_Data#Hemodynamic_response_function_.28HRF.29)
