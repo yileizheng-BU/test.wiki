@@ -3,7 +3,7 @@ If the dataset is the first time to be loaded into Homer3, the dialog below will
 
 <br></br>
 <br></br>
-<img src="images/GUI/ConvertFormat.png" width="300">
+<img src="images/GUI/ConvertFormat.png" width="400">
 <br></br>
 <br></br>
   
