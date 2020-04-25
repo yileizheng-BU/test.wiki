@@ -29,4 +29,36 @@ To view time courses for more than one Hb type, click on the list box selections
 <br></br>
 <br></br>
 
+### Viewing HRF:
+After the HRF calculation, the results can be displayed by following these steps:  
+1. Select the element you want to show in the Current Processing Element window (you can select any run, subject, or group element here), then click on the HRF box and the channels as shown below.  
+
+<br></br>
+<br></br>
+<img src="images/RunProc/ViewHRF.png" width="800">
+<br></br>
+<br></br>
+  
+2. By default, the HbO data will show in the data plot window. You can display the HbR or HbT data by selecting the corresponding options, also display them simultaneously.  
+
+<br></br>
+<br></br>
+<img src="images/RunProc/ViewHBO.png" width="800">
+<br></br>
+<br></br>
+
+<br></br>
+<br></br>
+<img src="images/RunProc/ViewHBOandHBR.png" width="800">
+<br></br>
+<br></br>
+  
+3. If you have multiple conditions, Homer3 will display the HRF for the first condition by default. You can also choose other conditions to plot their HRFs. 
+
+<br></br>
+<br></br>
+<img src="images/RunProc/MultipleConds.png" width="800">
+<br></br>
+<br></br>
+
 
