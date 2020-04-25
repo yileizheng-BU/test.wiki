@@ -17,7 +17,7 @@ Then drag the cursor in the Data Plot window across the time points that contain
 After that, you will see a pink patch like the one shown below. Any stimulus marks within this temporal range will become dashed to indicate that this stimulus mark has been toggled off and will thus not be included in the HRF calculation.
 <br></br>
 <br></br>
-<img src="images/GUI/SelectExcluded02.png" width="500">
+<img src="images/GUI/SelectExcluded02.PNG" width="500">
 <br></br>
 <br></br>
 If you wish to delete the pink patch, click on the pink patch and a dialog that asks whether to remove this exclude region will appear as shown below. Click the Yes button to delete the pink patch (that is un-doing the operation of excluding data).
