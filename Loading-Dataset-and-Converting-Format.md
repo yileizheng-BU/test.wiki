@@ -1,0 +1,1 @@
+To load fNIRS dataset into Homer3 GUI, navigate to the folder containing the dataset to be analyzed and type Homer3 in the Matlab command window. If the dataset is the first time to be loaded into Homer3, the dialog below will appear to ask whether to convert .nirs files to .snif format and load them. Click the **Yes **button then the dataset will begin to be loaded.
