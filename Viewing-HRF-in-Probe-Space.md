@@ -21,13 +21,13 @@ You can also scale the data, view time markers and amplitude, display pruned cha
 * To scale the HRF figures, click the + or – to adjust the range of X and Y axes OR directly enter the scale value in the right edit box.
 <br></br>
 <br></br>
-<img src="images/GUI/ScaleHRF.PNG" width="200">
+<img src="images/GUI/ScaleHRF.PNG" width="400">
 <br></br>
 <br></br>
 * To view time markers, set Interval time and Amplitude, then click the Show Time Markers radio button. The time markers will be displayed in black vertical lines.
 <br></br>
 <br></br>
-<img src="images/GUI/ViewTimeMarker.PNG" width="200">
+<img src="images/GUI/ViewTimeMarker.PNG" width="400">
 <br></br>
 <br></br>
 * To view pruned channel data, click the show Hidden Measurements radio button and the HRF of pruned channels will be presented in dashed curves.
