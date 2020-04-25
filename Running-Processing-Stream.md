@@ -8,7 +8,7 @@ After selecting the desired processing stream and modifying the parameter settin
 
 <br></br>
 <br></br>
-<img src="images/RunProc/CalculateForRun.png" width="600">
+<img src="images/RunProc/CalculateForRun.png" width="800">
 <br></br>
 <br></br>
   
@@ -16,7 +16,7 @@ After selecting the desired processing stream and modifying the parameter settin
 
 <br></br>
 <br></br>
-<img src="images/RunProc/CalculateForSubj.png" width="600">
+<img src="images/RunProc/CalculateForSubj.png" width="800">
 <br></br>
 <br></br>
 
@@ -24,7 +24,7 @@ After selecting the desired processing stream and modifying the parameter settin
 
 <br></br>
 <br></br>
-<img src="images/RunProc/CalculateForGroup.png" width="600">
+<img src="images/RunProc/CalculateForGroup.png" width="800">
 <br></br>
 <br></br>
   
@@ -36,7 +36,7 @@ After the calculation, you can export the HRF data (see [Exporting HRF and HRF m
 
 <br></br>
 <br></br>
-<img src="images/RunProc/ViewHRF.png" width="600">
+<img src="images/RunProc/ViewHRF.png" width="800">
 <br></br>
 <br></br>
   
@@ -44,13 +44,13 @@ After the calculation, you can export the HRF data (see [Exporting HRF and HRF m
 
 <br></br>
 <br></br>
-<img src="images/RunProc/ViewHBO.png" width="600">
+<img src="images/RunProc/ViewHBO.png" width="800">
 <br></br>
 <br></br>
 
 <br></br>
 <br></br>
-<img src="images/RunProc/ViewHBOandHBR.png" width="600">
+<img src="images/RunProc/ViewHBOandHBR.png" width="800">
 <br></br>
 <br></br>
   
@@ -58,7 +58,7 @@ After the calculation, you can export the HRF data (see [Exporting HRF and HRF m
 
 <br></br>
 <br></br>
-<img src="images/RunProc/MultipleConds.png" width="600">
+<img src="images/RunProc/MultipleConds.png" width="800">
 <br></br>
 <br></br>
   
