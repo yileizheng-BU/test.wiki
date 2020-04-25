@@ -11,4 +11,18 @@ After that, the selected stimulus mark will be dashed in the StimEditGUI, as wel
 <img src="images/GUI/ExcludeMark2.png" width="800">
 <br></br>
 <br></br>
-You can select the excluded stimulus mark and click the **Toggle active on/off** button again to toggle on it. 
+You can select the excluded stimulus mark and click the **Toggle active on/off** button again to toggle on it.  
+
+### Deleting stimulus marks:
+To delete a stimulus mark, select the mark and click the Delete button in the pop-up menu. Here we deleted the fourth stimulus mark (at the 121.1938 time point) as an example.
+<br></br>
+<br></br>
+<img src="images/GUI/DeleteMark.png" width="800">
+<br></br>
+<br></br>
+This stimulus mark will disappear in the StimEditGUI, and its record in the user data table will be deleted as well, as shown below.
+<br></br>
+<br></br>
+<img src="images/GUI/DeleteMark2.png" width="800">
+<br></br>
+<br></br>
