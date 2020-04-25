@@ -6,9 +6,11 @@ The **Plot Type Select Window** is designed to select what type of data to displ
 <img src="images/GUI/PlotTypeSelectWindow.png" width="800">
 <br></br>
 <br></br>
-The geometry of sources, detectors and channels are displayed in the **Probe Geometry Window**, in which red numbers designate sources, blue numbers designate detectors, and gray lines between them represent the measurement channels. To view the raw data please follow these steps:
-(1)  Select a snif file you wish to view in the Current Processing Element; 
-(2)  Click on one of the source-detector channels in the Probe Geometry Window, and the raw data of the selected channels will show in the Data Plot Window as follows. Typically, time courses for several channels are displayed simultaneously, since an optode usually has more than one channel associated with it.
+The geometry of sources, detectors and channels are displayed in the **Probe Geometry Window**, in which red numbers designate sources, blue numbers designate detectors, and gray lines between them represent the measurement channels.  
+To view the raw data please follow these steps:  
+(1)  Select a snif file you wish to view in the Current Processing Element;  
+(2)  Click on one of the source-detector channels in the Probe Geometry Window, and the raw data of the selected channels will show in the Data Plot Window as follows.  
+Typically, time courses for several channels are displayed simultaneously, since an optode usually has more than one channel associated with it.
 <br></br>
 <br></br>
 <img src="images/GUI/ViewRawdata.png" width="800">
