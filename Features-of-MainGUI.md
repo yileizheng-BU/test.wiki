@@ -1,0 +1,1 @@
+The MainGUI is called Homer3. To run the Homer3 GUI, type Homer3 in the Matlab command window, navigate to a folder that contains fNIRS data files, and select to open it. 
