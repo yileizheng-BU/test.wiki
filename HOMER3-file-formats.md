@@ -7,6 +7,8 @@ There are five format files that Homer3 uses:
 
 ### SD format file
 .sd file format describes the 2D source-detector geometry and contains the structured variable SD with the following fields:  
+
+
 Lambda - Wavelengths used for data acquisition; dimensions (number of wavelengths) by 1  
 SrcPos - Array of probe coordinates of the lasers; dimensions (number of lasers) by 3  
 DetPos - Array of probe coordinates of the detectors; dimensions (number of detectors) by 3  
@@ -17,7 +19,7 @@ Column 1 index of the source from the SD.SrcPos list.
 Column 2 index of the detector from the SD.DetPos list.  
 Column 3 is unused right now and contains all ones.  
 Column 4 index of the wavelength from SD.Lambda.  
-The SD structure is also incorporated in the .nirs file format, and you can create your own .sd files by using AtlasViewer.
+The SD structure is also incorporated in the .nirs file format, and you can create your own .sd files by using [AtlasViewer](https://github.com/BUNPC/AtlasViewer).
 
 ### NIRS format file
 The most basic unit of a HOMER data set is a matlab file in the NIRS format that is the result of data acquisition.  
