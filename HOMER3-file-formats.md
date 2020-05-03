@@ -9,7 +9,7 @@ There are five format files that Homer3 uses:
 .sd file format describes the 2D source-detector geometry and contains the structured variable SD with the following fields:  
 <br></br>
 <br></br>
-<img src="images/InputFiles/SDfile.png" width="800">
+<img src="images/InputFiles/SDfile.PNG" width="600">
 <br></br>
 <br></br>
 
@@ -26,7 +26,7 @@ NIRS format file is the most basic unit of a HOMER data set and contains the res
 The NIRS format contains the following variables:  
 <br></br>
 <br></br>
-<img src="images/InputFiles/NIRSfile.png" width="800">
+<img src="images/InputFiles/NIRSfile.PNG" width="600">
 <br></br>
 <br></br>
 
